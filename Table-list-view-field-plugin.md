@@ -160,7 +160,7 @@ You can then have a _select_one_ field that uses this choice list and give it an
 
 Once you have entered some data, you will get a view like this:
 
-![Picture of table with sample data](extras/sample-table.png)
+![Picture of table with sample data](extras/sample-table.PNG)
 
 
 You can sort the table by age by clicking/tapping on the column header making it easy to select the youngest or oldest member. 
