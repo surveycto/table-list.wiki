@@ -152,7 +152,7 @@ You can then have a _select_one_ field that uses this choice list and give it an
    </td>
    <td>Select the oldest household member present?
    </td>
-   <td>`custom-table-list (delimiter="|", headers="Name,Gender,Age")`
+   <td>custom-table-list (delimiter="|", headers="Name,Gender,Age")
    </td>
   </tr>
 </table>
