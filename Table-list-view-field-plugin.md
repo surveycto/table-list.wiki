@@ -101,7 +101,7 @@ The delimiter option specifies the pipe character that was used in the _label_ c
 </table>
 
 
-<h2>Detailed Example:</h2>
+<h2>Detailed example</h2>
 
 
 _Download the [sample form here](https://github.com/surveycto/table-list/raw/master/extras/example_form/table-list%20sample%20folder.zip) and the [field plug-in file](https://github.com/surveycto/table-list/raw/master/table-list.fieldplugin.zip) here and upload to your server to test this out._
@@ -187,4 +187,4 @@ If you plan on exporting data in SPSS format or to view in Stata, it is worth co
 
 Thankfully, SurveyCTO's [support for multiple languages](https://docs.surveycto.com/02-designing-forms/02-additional-topics/07.translating.html) can help. Aside from allowing for forms that respondents and enumerators who speak different languages can understand, you could also include an additional label translation that contains the ideal labels for your data. In other words, while you may prefer labels in English, you might include an additional translation option, also with English labels that you want labelling your values - not intended for users of the form.
 
-**Note: **While you can choose the language to use for labels when generating a Stata .do file, the SPSS .sav file you can generate will export in the default language only. However, it is possible to change the default language before exporting so that you can get ideally labelled data.
+**Note:** While you can choose the language to use for labels when generating a Stata .do file, the SPSS .sav file you can generate will export in the default language only. However, it is possible to change the default language before exporting so that you can get ideally labelled data.
