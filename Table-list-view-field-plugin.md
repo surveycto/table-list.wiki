@@ -104,7 +104,7 @@ The delimiter option specifies the pipe character that was used in the _label_ c
 <h2>Detailed Example:</h2>
 
 
-_Download the [sample form here](https://docs.google.com/spreadsheets/d/1NMCYv-1yb41Ex9qCQqkEMJhOLA9C0c2aRYaqMBcX4vE/edit#gid=1196240082) and the [field plug-in file](https://github.com/surveycto/table-list) here and upload to your server to test this out._
+_Download the [sample form here](https://github.com/surveycto/table-list/raw/master/extras/example_form/table-list%20sample%20folder.zip) and the [field plug-in file](https://github.com/surveycto/table-list/raw/master/table-list.fieldplugin.zip) here and upload to your server to test this out._
 
 One of the most common workflows amongst SurveyCTO users involves collecting demographic information on household members. SurveyCTO provides a number of ways of doing this and even has workflows that allow for collecting information about household members and choosing from a list of those members. This is well [documented here](https://docs.surveycto.com/02-designing-forms/04-sample-forms/09.rosters-choosing-earlier-entries.html) so take some time to read through and understand how the roster information is being collected and stored. In this example we modify the second variation to give us a table-list of household members, displaying their names, genders and ages. 
 
