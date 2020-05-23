@@ -60,7 +60,7 @@ Following the example earlier, a choice list prepared for use with the table-vie
 
 Notice in the _label_ column that the attributes are delimited by a "|" (or "pipe") character. The field plug-in is specified in the form design by using the following in the _appearance_ for a _select_one_ or _select_multiple_ field:
 
-`custom-table-list(delimiter="|", headers="Name, Gender, Age")`
+`custom-table-list(delimiter='|', headers='Name, Gender, Age')`
 
 The delimiter option specifies the pipe character that was used in the _label_ column, which is where column breaks will appear. You can use any other character as a delimiter though. Together with the "headers", the following table is displayed:
 
